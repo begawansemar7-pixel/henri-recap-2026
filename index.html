@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1626"><meta name="description" content="Henri Setiawan Wyatno — perjalanan kepemimpinan, inovasi, kontribusi dan ketangguhan sepanjang 2026."><title>Henri Recap 2026 — A Year of Transformation</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="shell">
+<header class="header"><a class="brand" href="#" aria-label="Kembali ke awal"><span class="monogram">H<span>.</span></span><span>HENRI<span class="brand-year"> / 2026</span><small>THE ANNUAL REVIEW</small></span></a><div class="header-actions"><button class="music-toggle" id="music-toggle" type="button" aria-label="Nyalakan musik latar" aria-pressed="false" title="Nyalakan musik latar"><span class="music-icon" aria-hidden="true">♫</span><span id="music-label">Music Off</span></button><button class="ghost" id="chapters" aria-label="Lihat daftar bab"><span class="menu-icon">☷</span> <span class="desktop-label">Daftar bab</span></button><button class="outline" id="poster">Simpan recap</button></div></header>
+<main>
+<div class="stage" id="stage" aria-live="polite"></div>
+<div class="bottom"><div class="progress-wrap"><div class="progress" id="progress" aria-label="Progres bab"></div><div class="page-info"><span id="current-label"></span><span id="autoplay-status" aria-hidden="true">Mode manual</span><span id="count"></span></div></div><div class="controls"><button id="prev" aria-label="Bab sebelumnya" class="nav">‹</button><button id="autoplay-toggle" class="nav autoplay-toggle" type="button" aria-pressed="false" aria-label="Putar otomatis" title="Putar otomatis"><span aria-hidden="true" id="autoplay-icon">▶</span></button><button id="next" aria-label="Bab berikutnya" class="nav next">›</button></div></div>
+</main>
+<footer><span>HENRI SETIAWAN WYATNO</span><span>Leadership · Innovation · Impact · Resilience</span><span>31 DEC 2026</span></footer>
+</div>
+<dialog id="chapter-modal"><div class="modal-top"><div><p class="eyebrow">THE ANNUAL REVIEW</p><h2>Perjalanan 2026</h2></div><button id="close-dialog" aria-label="Tutup daftar bab" class="nav">×</button></div><div class="chapter-list" id="chapter-list"></div><p class="note">Recap pribadi berdasarkan catatan perjalanan; bukan laporan KPI perusahaan.</p></dialog>
+<div id="toast" role="status"></div>
+<audio id="background-music" src="background-music.mp3" preload="none" loop></audio>
+<script src="app.js"></script><script src="music.js"></script><script src="autoplay.js"></script></body></html>
